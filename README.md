@@ -28,7 +28,7 @@
 
 ### Web 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,nodejs" alt="Web" />
+  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs" alt="Web" />
 </p>
 
 ### Databases
